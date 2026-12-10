@@ -1,0 +1,2 @@
+[console_scripts]
+deployer = deployment_engine.cli:main
