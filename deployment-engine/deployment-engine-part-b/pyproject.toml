@@ -1,0 +1,31 @@
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deployment-engine-part-b"
+version = "0.1.0"
+description = "Project intelligence analysis for Deployment Engine"
+requires-python = ">=3.12,<3.14"
+license = { text = "Proprietary" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9.0"]
+
+[project.scripts]
+deployer-intelligence = "deployment_engine.intelligence.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["deployment_engine.intelligence*"]
+namespaces = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

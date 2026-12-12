@@ -1,0 +1,30 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Runtime data
+workspace/
+*.pytest_cache.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+deployment-engine-part-a-v2.zip
