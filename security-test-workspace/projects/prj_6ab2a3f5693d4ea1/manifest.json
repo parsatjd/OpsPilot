@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "project_id": "prj_6ab2a3f5693d4ea1",
+  "snapshot_id": "snp_eceabd4e07e346a9",
+  "created_at": "2026-12-10T16:19:14.048255+00:00",
+  "source_kind": "directory",
+  "source_name": "test-project",
+  "source_file_count": 1,
+  "source_total_bytes": 30,
+  "source_hash": "f61807366b0ccf0fd914e4ad380d52ee5758af610a59f1bbb012630715a653fc",
+  "snapshot_hash": "f61807366b0ccf0fd914e4ad380d52ee5758af610a59f1bbb012630715a653fc",
+  "status": "received",
+  "validation": {
+    "valid": true,
+    "file_count": 1,
+    "total_bytes": 30,
+    "directories": 0,
+    "sensitive_paths": [],
+    "large_files": [],
+    "warnings": [],
+    "errors": []
+  },
+  "sensitive_paths": []
+}

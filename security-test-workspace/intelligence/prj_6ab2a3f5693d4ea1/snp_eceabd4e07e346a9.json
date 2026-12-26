@@ -1,0 +1,133 @@
+{
+  "ai_analysis": {
+    "enabled": false,
+    "status": "disabled_by_configuration",
+    "suggestions": []
+  },
+  "dependencies": {
+    "dependencies": [],
+    "dependency_count": 0,
+    "ecosystems": [],
+    "lockfiles": [],
+    "policy": {
+      "installed_packages": false,
+      "lockfile_contents_fully_resolved": false,
+      "versions_modified": false
+    },
+    "schema_version": "1.0",
+    "warnings": []
+  },
+  "handoff": {
+    "ready_for_automated_build": false,
+    "reason": "Part C must validate the analysis and build plan before any build operation.",
+    "target": "Part C - Build Planning & Execution"
+  },
+  "integrity": {
+    "analysis_source": "part_a_immutable_snapshot",
+    "verified": true
+  },
+  "policy": {
+    "commands_executed": false,
+    "dependencies_installed": false,
+    "dockerfile_generated": false,
+    "original_source_modified": false,
+    "snapshot_modified": false
+  },
+  "project": {
+    "project_id": "prj_6ab2a3f5693d4ea1",
+    "snapshot_hash": "f61807366b0ccf0fd914e4ad380d52ee5758af610a59f1bbb012630715a653fc",
+    "snapshot_id": "snp_eceabd4e07e346a9",
+    "source_hash": "f61807366b0ccf0fd914e4ad380d52ee5758af610a59f1bbb012630715a653fc"
+  },
+  "report_path": "E:\\DevOps\\deployment-engine\\deployment-engine-part-a\\workspace\\intelligence\\prj_6ab2a3f5693d4ea1\\snp_eceabd4e07e346a9.json",
+  "runtime": {
+    "application_runtimes": [
+      "Python"
+    ],
+    "build_runtimes": [
+      "Python"
+    ],
+    "entry_point_confidence": "low",
+    "entry_points": [
+      {
+        "path": "main.py",
+        "type": "filename_convention",
+        "value": "Possible Python entry point"
+      }
+    ],
+    "policy": {
+      "commands_executed": false,
+      "source_modified": false
+    },
+    "schema_version": "1.0",
+    "suggested_commands": [],
+    "warnings": []
+  },
+  "scan": {
+    "directories": [],
+    "errors": [],
+    "files": [
+      {
+        "hidden": false,
+        "name": "main.py",
+        "parent": ".",
+        "path": "main.py",
+        "sensitive": false,
+        "size_bytes": 30,
+        "suffix": ".py"
+      }
+    ],
+    "root_name": "source",
+    "schema_version": "1.0",
+    "sensitive_paths": [],
+    "statistics": {
+      "directory_count": 0,
+      "file_count": 1,
+      "sensitive_file_count": 0,
+      "total_bytes": 30
+    },
+    "warnings": []
+  },
+  "schema_version": "1.0",
+  "services": {
+    "compose_files": [],
+    "database": {
+      "bundled_with_project": false,
+      "detected": false,
+      "note": "Database presence is not inferred from connection settings. No database service has been confirmed."
+    },
+    "external_dependencies": [],
+    "policy": {
+      "automatic_service_splitting": false,
+      "service_boundaries_are_heuristic": true
+    },
+    "schema_version": "1.0",
+    "services": [],
+    "warnings": [
+      "No separate service boundaries could be identified from directory names."
+    ]
+  },
+  "technology": {
+    "evidence": [
+      {
+        "path": "main.py",
+        "type": "file_extension",
+        "value": "Python"
+      }
+    ],
+    "frameworks": [],
+    "languages": [
+      {
+        "file_count": 1,
+        "name": "Python"
+      }
+    ],
+    "manifests": [],
+    "primary_language": "Python",
+    "schema_version": "1.0",
+    "warnings": []
+  },
+  "warnings": [
+    "No separate service boundaries could be identified from directory names."
+  ]
+}
